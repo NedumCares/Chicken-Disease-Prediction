@@ -36,4 +36,4 @@ The models achieved high accuracy (96%) with robust learning curves, as shown in
 
 ## 🚀 How to Use
 1. Install dependencies: `pip install torch torchvision seaborn scikit-learn`
-2. Run the training script chickendiseaseprediction.ipynb
+2. Run the training script `chickendiseaseprediction.ipynb`
