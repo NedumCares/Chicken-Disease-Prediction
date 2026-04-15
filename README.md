@@ -4,6 +4,7 @@ This project implements a high-precision diagnostic system for poultry health ma
 
 ## 📊 Dataset Overview
 The dataset consists of several thousand fecal images categorized into four main classes: **Healthy, Coccidiosis, Salmonella, and New Castle Disease (NCD)**. 
+DataSet Source: https://www.kaggle.com/datasets/allandclive/chicken-disease-1
 
 ### Data Samples
 Below are representative samples from our dataset used for training and validation:
