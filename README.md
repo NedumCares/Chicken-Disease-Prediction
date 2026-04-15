@@ -8,7 +8,7 @@ The dataset consists of several thousand fecal images categorized into four main
 ### Data Samples
 Below are representative samples from our dataset used for training and validation:
 
-![Data Samples](datasample.jpg)
+![Data Samples](datasample.png)
 
 ### Class Distribution
 To ensure a robust model, we analyzed the data distribution. While some classes are more prevalent (Salmo, Cocci), our use of **5-Fold Cross-Validation** and specific data augmentations helps the model generalize across all categories.
@@ -30,11 +30,9 @@ I developed two distinct pipelines to compare performance between traditional Co
 * **Metrics:** Evaluation based on Accuracy, Precision, Recall, and F1-Score to handle class imbalances effectively.
 
 ## 📈 Performance Results
-The models achieved high accuracy (98%+) with robust learning curves, as shown in the training logs.
+The models achieved high accuracy (96%) with robust learning curves, as shown in the training logs.
 
-*(Tip: You can add your Loss Curve image here too!)*
 
 ## 🚀 How to Use
-1. Clone the repository: `git clone https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git`
-2. Install dependencies: `pip install torch torchvision seaborn scikit-learn`
-3. Run the training script or load the `best_resnet50_model.pth` for inference.
+1. Install dependencies: `pip install torch torchvision seaborn scikit-learn`
+2. Run the training script or load the `best_resnet50_model.pth` for inference.
