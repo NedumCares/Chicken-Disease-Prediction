@@ -31,7 +31,7 @@ I developed two distinct pipelines to compare performance between traditional Co
 * **Metrics:** Evaluation based on Accuracy, Precision, Recall, and F1-Score to handle class imbalances effectively.
 
 ## 📈 Performance Results
-The models achieved high accuracy (96%) with robust learning curves, as shown in the training logs.
+The models achieved high accuracy (96%) with robust learning curves, as shown in the training logs of the training script.
 
 
 ## 🚀 How to Use
